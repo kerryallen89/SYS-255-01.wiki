@@ -21,3 +21,13 @@ After running the command "sudo cat /var/log/messages | gre wks01-kerry" inside 
 After performing a release and renew of my DHCP by using the commands "ipconfig /release" and "ipconfig /renew" I was able to capture the traffic through Wireshark. After filtering the capture packets to just show UDP packets captured on port 67 by using the display filter "udp.port==67" I was given 5 packets. These packets were key DHCP messages which shows the process of releasing, renewing and the computer acknowledging that the interaction had gone on. 
 
 ### **Deliverable 4. Figure out how to change the default lease time given to DHCP clients to 1 hour with a max lease time of four hours. Provide a screenshot displaying the new configuration, along with the shot confirming the change.**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/4e6afeed-71bc-446c-ae3c-48faada9a45e)
+
+To change the lease time, I added two lines within /etc/dhcp/dhcpd.conf which were “default-lease-time 3600;” and “max-lease-time 14400;”. The value 3600 is the number of seconds in an hour and 14400 is the number of seconds in 4 hours. After setting the default and max lease time, I refreshed the services and rebooted the windows client, as well as releasing and renewing my IP address. 
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/cb740831-289a-4dc0-a594-53089e2a50fc)
+
+This next screenshot shows that I can ping the DHCP server and the lease time is shown when I perform ipconfig /all. 
+
+

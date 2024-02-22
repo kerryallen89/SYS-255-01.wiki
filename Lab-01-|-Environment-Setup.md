@@ -4,8 +4,8 @@
 
 ![image](https://github.com/kerryallen89/SYS-255-01-System-Admin-Net-Services-I/assets/113961774/8d3b6c33-b70c-464c-8b25-b1e1087a4c34)
 
-**This screenshot shows the successful ping from FW01 to Champlain.edu with one successful ICMP packet because the top highlighted message shows that 64 bytes were returned. The bottom highlighted message shows 1 packet being transmitted and 1 being received, as well as 0.0% packet loss.
-**
+This screenshot shows the successful ping from FW01 to Champlain.edu with one successful ICMP packet because the top highlighted message shows that 64 bytes were returned. The bottom highlighted message shows 1 packet being transmitted and 1 being received, as well as 0.0% packet loss.
+
 
 ### **Deliverable 2: On wks01, figure out how to invoke powershell and provide a screenshot similar to the one below showing the output of the following commands:  whoami, hostname, ping -n 1 google.com and ipconfig (2 points)**
 
@@ -23,8 +23,8 @@ This screenshot shows the successful navigation to Champlain.edu using chrome on
 
 ![image](https://github.com/kerryallen89/SYS-255-01-System-Admin-Net-Services-I/assets/113961774/9495fba8-0efb-4b18-9b3b-0615d70b49c7)
 
-**This screenshot shows the successful tracert against [www.champlain.edu](http://www.champlain.edu/). Normally, the tracert command will do a maximum of 30 hops. But to do a maximum of 3 hops (or any amount of hops) you can do the command tracert -h 3 [www.champlain.edu](http://www.champlain.edu/) -h represents the maximum amount of hops the tracert has to do. I also marked out the tracing route which is to www.champlain.edu  which also shows the site's IP address which is 209.115.107.132. The final box shows the amount of hops that were taken, how long each hop took which was 1 millisecond, and the locations of each hop.**
+This screenshot shows the successful tracert against [www.champlain.edu](http://www.champlain.edu/). Normally, the tracert command will do a maximum of 30 hops. But to do a maximum of 3 hops (or any amount of hops) you can do the command tracert -h 3 [www.champlain.edu](http://www.champlain.edu/) -h represents the maximum amount of hops the tracert has to do. I also marked out the tracing route which is to www.champlain.edu  which also shows the site's IP address which is 209.115.107.132. The final box shows the amount of hops that were taken, how long each hop took which was 1 millisecond, and the locations of each hop.
 
 ### **Consider this lab.  What technical terms or steps were you unfamiliar with?  Provide at least 3 examples (1 point).**
 
-**A step of the lab I was unfamiliar with was manually inputting the IP address, Subnet Mask, Default Gateway, and Preferred DNS Server into Windows. Almost all of the time, Windows automatically connects to the network and you’re all good. However, for this assignment, I had trouble trying to access the TCP/IPv4 Properties and trying to get connected to the network. I have done this before with a packet tracer where you need to manually put in the network configurations, but for Windows, this was new for me. In the TCP/IPv4 Properties, I saw Preferred DNS Server which I know, but I am curious about what Alternate DNS Server is. Is it some sort of backup for the Preferred DNS server, or is it a completely different DNS server altogether?**
+A step of the lab I was unfamiliar with was manually inputting the IP address, Subnet Mask, Default Gateway, and Preferred DNS Server into Windows. Almost all of the time, Windows automatically connects to the network and you’re all good. However, for this assignment, I had trouble trying to access the TCP/IPv4 Properties and trying to get connected to the network. I have done this before with a packet tracer where you need to manually put in the network configurations, but for Windows, this was new for me. In the TCP/IPv4 Properties, I saw Preferred DNS Server which I know, but I am curious about what Alternate DNS Server is. Is it some sort of backup for the Preferred DNS server, or is it a completely different DNS server altogether?

@@ -28,4 +28,5 @@ Deliverable 3.  Sign out of WKS01, and provide a screenshot showing the changes 
 > This screenshot shows that the list of previously logged-in users is not shown on the login screen of WKS02-Kerry. At the time of writing this, I turned off this feature as I didn't like it on my VM just as a comment from me. 
 
 How would you prepare for next week's assessment?
+
 > For next week's assessment, I feel that utilizing the Github that I have created for this course and looking back at previous labs would benefit me for this assessment. I do not think creating a Current Network Diagram would benefit me as I do believe my Github is sufficient. 

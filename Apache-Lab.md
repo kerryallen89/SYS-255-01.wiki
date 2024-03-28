@@ -62,12 +62,21 @@ This screenshot shows my PHP code inside my ad02-kerry VM and the output on my W
 
 **What is realmd?**
 
-Realmd is a system that provides a clear way to join identity domains to achieve direct domain intergration. It will configure Linux system services, such as SSSD (System Security Services Daemom) to connect to the domain. 
+Realmd is a system that provides a clear way to join identity domains to achieve direct domain integration. It will configure Linux system services, such as SSSD (System Security Services Daemom) to connect to the domain. 
 
 **Why use realmd?**
 
-Realmd ensures that the system is properly configured for services such as SSSD as it is a back-end identity provider for both local systems and Active Directory. Realmd simplifies the configuration of SSSD by searching to identify available AD and Identity Management domains and then join the system to the domain. It will also set up required client services that are used to connect to the given identity domain and manage user access. 
+Realmd ensures that the system is properly configured for services such as SSSD as it is a back-end identity provider for both local systems and Active Directory. Realmd simplifies the configuration of SSSD by searching to identify available AD and Identity Management domains and then joining the system to the domain. It will also set up required client services that are used to connect to the given identity domain and manage user access. 
 
 > SOURCE: https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/windows_integration_guide/ch-configuring_authentication
+
+**How to install realmd?**
+
+To install realmd within web01, you must type the command **_"sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd"_**. This command lets you install realmd, which makes it easier to join Linux systems to a Windows Active Directory Domain. 
+
+**Joining the Domain**
+
+To join our Active Directory domain after successfully installing realmd, we must type in the command **_"realm join --user=(your-domain-admin-username@yourdomain.local yourdomain.local)(THIS IS YOUR OWN SO FOR ME ITS kerry.allen-adm@kerry.local kerry.local)"_**. 
+
 
 

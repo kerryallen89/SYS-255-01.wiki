@@ -1,5 +1,7 @@
 # **Apache Lab Deliverables**
 
+## **Firewall-cmd Config + Apache Installation**
+
 ### **Deliverable 1.  Using PuTTY or SSH from AD02 to Web01, provide a screenshot that shows:**
 
 * Your console login as a named sudo user and your elevation to root.  The hostname should already be set.  This implies that wks01 has network connectivity, you have downloaded PuTTY (you may need to work your way around the DHCP outage), and that you have properly configured DNS for web01.

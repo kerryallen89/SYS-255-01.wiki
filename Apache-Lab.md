@@ -58,6 +58,8 @@ After finishing the install, you now have access to being able to use PHP code a
 
 This screenshot shows my PHP code inside my ad02-kerry VM and the output on my WKS02-kerry website. This is the default code that is used as an example but the only thing I changed was **_"HELLO SYS255"_** to **_"THIS IS KERRY'S PHP CODE"_**. Other than that, the code is simple. It says to echo a list of values from 1 to 10, but to echo **_"X is now:"_** with it. 
 
+## **LINUX DOMAIN JOIN**
+
 ### **Realmd**
 
 **What is realmd?**
@@ -78,5 +80,19 @@ To install realmd within web01, you must type the command **_"sudo yum install -
 
 To join our Active Directory domain after successfully installing realmd, we must type in the command **_"realm join --user=(your-domain-admin-username@yourdomain.local yourdomain.local)(THIS IS YOUR OWN SO FOR ME ITS kerry.allen-adm@kerry.local kerry.local)"_**. 
 
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/7b1f3c0e-1cac-469c-a8c9-549ab48044b2)
 
+> I had problems with trying to join the domain. I thought it was something to do with the times as one of the VMs was off by 40 seconds but it was me putting the domain admin username in. I thought it was **_"kerry-adm"_** and not **_"kerry.allen-adm"_**. 
+
+**Deliverable 6. Provide a screenshot showing a domain login via PuTTY or SSH to web01.  Issue the id, whoami, and pwd commands.**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/22c0aa9f-1149-43d8-88ef-e12f5966bec3)
+
+This screenshot shows a domain login through SSH to web01 on Alice. I was able to do this by typing the command **_"alice@kerry.local@web01-kerry"_**. I then issued the id, whoami, and pwd commands while SSH-d into Alice.
+
+**Deliverable 7.  The realm join operation should add web01 to Active Directory Users and Computers on the Domain Controller.  Provide a screenshot similar to the one below:**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/cd4f0c86-71a9-45dd-af07-2ca864ad4d35)
+
+This screenshot shows that the realm join operation worked and added web01 to the Active Directory Users and Computers inside the Domain Controller. 
 

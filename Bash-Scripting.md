@@ -53,7 +53,88 @@ This next image shows me performing the command **_"awk -F '[:]' '{ print "group
 
 This then puts us to the next section of the lab which is pipelining with |.
 
-### **Pipelining with |**
+## **Deliverables**
+
+### **Deliverable 1.  Provide a screenshot of filtering entries with the group "wheel".**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/f9a3050d-1160-474e-b3ab-4522bf96e393)
+
+In this screenshot, I filter the results of the users to those who are in the group "wheel" by doing the command **_"awk -F '[:]' '{ print "group:" $1, " groupid:" $3 "members:" $4 }' /etc/group | grep wheel"_**. 
+> This command also filters those results to sudo users as well.
+
+### **Deliverable 2.  Provide the screenshot running a one liner and its output that you used to produce the similar output above.**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/a71d5361-0263-40bf-a81a-4201ae8aaf84)
+
+Using the command **_"awk -F '[:]' '{ print "name:" $1, " uid:" $3, " group_id:" $4, " homedir:" $6, " shell:" $7 }' /etc/passwd"_** we can create a similar script to the one that parsed **_/etc/group_**. This lists the names, the UIDs, GIDs, Directories, and Shell Fields of everything within that file. 
+
+### **Brace Expansion + Installing Tree**
+
+**What is Tree?**
+
+Tree is a cross-platform command line program used to list or display the content of a directory in a format that looks like a tree. This is beneficial as it shows the directory paths and files in each sub-directory and a summary of the total number of sub-directories and files. 
+> **_SOURCE: https://www.tecmint.com/linux-tree-command-examples/_**
+
+**How to Install Tree**
+
+All you need to do is type in **_"sudo yum install tree"_** and it installs it. 
+> No need to restart it or anything, it works right off the rip. 
+
+**Brace Expansions**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/8ffc6d36-8f13-41f1-b2f4-fdf5880c24b7)
+
+In this screenshot, I created the directory **_"bashstuff"_**, I then created 9 directories by doing the command **_"mkdir -p bashstuff/{dira,dirb,dirc}/sub1/sub2"_** and then displayed that by doing the command **_"tree bashstuff/_**. 
+
+**Loops**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/0ba72542-7b51-4435-a491-9766484e0bf3)
+
+In this screenshot, I create a sequence from 1 through 10. The next part then tells the script to echo **_"num:"_** onto the existing numbers to make it a proper list. 
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/cd104de0-f6b9-443e-9005-a0948fb04935)
+
+I then recreated this sequence into a script called **_"loop.sh"_**. When I run the script through bash, it outputs the same thing that I created above. 
+
+### Deliverable 3.  Ping Sweeper.  Convert the script above, using both the echo and possibly the ping command on the following line (1 ping only).  Attempt to ping 192.168.4.1-10. Provide a screenshot showing your updated bash script **_syntax_**, and its output. It should have an **_output_** similar to that shown below.  For a challenge, filter out the **_failed_** pings.
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/66838f19-28f9-46e9-9d65-329725cde300)
+
+This is the script where it says if the destination IP is reachable or not and below is the output of said script:
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/3a165a16-00ab-4a10-a768-dcc9710960ce)
+
+Here is an altered version of this script where the failed pings are filtered out and not shown:
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/813dade9-cfb4-4ec2-893d-eeb69873c82f)
+
+Here's the output:
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/26f48b90-0a95-494b-b5f8-f9b70fb9ed8e)
+
+This straight-up removes the fields of where the unreachable IPs would be located but leaves it with a harsh gap in the list. The better alternative would just be to remove the mentions of an unreachable IP in the script altogether as shown below:
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/647c3844-ae9c-4709-ae0d-b5343a9021fd)
+
+Here is the output:
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/16116e6d-d13a-4937-96af-4b4618cd1bcc)
+
+### **Deliverable 4.  Create an nslookup script (nslu.sh) that provides just the DNS names for those systems found.  Use your Virtual LAN address space this time 10.0.5.x.  Provide a screenshot showing your updated bash script syntax, and your output.**
+
+**What the script looks like:**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/c07c1b69-6375-4437-8d58-6734b7b8e4fa)
+
+What the output looks like:
+
+
+
+
+
+
+
+
 
 
 

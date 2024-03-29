@@ -138,9 +138,30 @@ Below is the syntax for a script called **_"params.sh"_**. The screenshot shows 
 
 ### **Deliverable 5.  Modify one of your previous scripts to take an input parameter (perhaps a network prefix).  Provide a screenshot of both the output and the shell script syntax.**
 
+**This is the syntax for the modified nslu.sh script that I created:**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/d9589d2c-feb8-4faa-9f3a-91191c43e0e1)
+
 **The output of this modified script is below:**
 
 ![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/57b193a9-28e5-45e9-a999-b29bdaf21eec)
+
+### **Deliverable 6: Install nmap and create a bash script that will ask for user input on nmap parameters (hint: look up command switches for nmap parameters), and then execute those parameters after nmap is installed.  Run an nmap quick scan against your 10.0.5.0/24 network.  Provide a screenshot of your script output, as well as the script syntax.**
+
+### **Installing Nmap**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/8f49a98e-3d6b-4e94-9d04-cfd3bd8935da)
+
+All you have to do is use the command **_"sudo yum install nmap"_**
+
+This is a script I made for the nmap scan:
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/59a431e2-2c8d-44a1-b83e-4f6a5390cacf)
+
+Running nmap with the script:
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/2a932e25-22d7-4438-9318-3695595f48bf)
+> **Not a complete screenshot for privacy reasons**
 
 
 

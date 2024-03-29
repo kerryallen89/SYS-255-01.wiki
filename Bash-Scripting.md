@@ -124,9 +124,24 @@ Here is the output:
 
 **What the script looks like:**
 
-![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/c07c1b69-6375-4437-8d58-6734b7b8e4fa)
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/cc78ad88-fbdf-4b47-9fd3-45e6de77baf5)
 
-What the output looks like:
+**What the output looks like:**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/f58fb1ee-fb26-4a0c-98ed-75129ed8fa6c)
+
+### **Basic Input Parameters**
+
+Below is the syntax for a script called **_"params.sh"_**. The screenshot shows what happens when you run the script in root inside the /etc/passwd sub-directory:
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/cb18ad0d-fcba-4921-a4e0-5b1817726cb6)
+
+### **Deliverable 5.  Modify one of your previous scripts to take an input parameter (perhaps a network prefix).  Provide a screenshot of both the output and the shell script syntax.**
+
+**The output of this modified script is below:**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/57b193a9-28e5-45e9-a999-b29bdaf21eec)
+
 
 
 

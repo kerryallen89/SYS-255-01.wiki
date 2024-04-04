@@ -105,27 +105,64 @@ Move over to your AD Server (Windows Server) and open up a Powershell prompt.  T
 
 ![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/165a5178-d363-44b8-b35a-b469aab5b9b6)
 
-`New-ADUser -SamAccountName "TotallyNotKerry" -Name "Not Kerry`
+`New-ADUser -SamAccountName "TotallyNotKerry" -Name "Not Kerry"`
 
 > **Arguments for this command:**
-
+>
 > `-SamAccountName`
-
-> * Specifies the User Logon Name
-
+>
+>* Specifies the User Logon Name
+>
 > `-Name`
-
-> * Specifies the full name of the user 
-
+>
+>* Specifies the full name of the user 
+>
 > SOURCE: https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-aduser?view=windowsserver2022-ps
 
 ![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/e15609d4-2f8a-43ca-879c-15c6d136581a)
 
-``
+`New-ADGroup -Name "CoolGroup"`
 
+> **Arguments for this command**
+>
+> `-Name`
+> * Specifies the CN (common name) of the group
+>
+> `-GroupScope`
+>
+> * Specifies the scope of the group
+>
 > SOURCE: https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adgroup?view=windowsserver2022-ps
 
 ![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/85fb03dc-fdc4-43d7-a905-66a4667a6aa0)
+
+`Add-ADGroupMember -Identity "CoolGroup" -Members "TotallyNotKerry"`
+
+> **Arguments for this command:**
+>
+>`-Identity`
+>
+> * Specifies the group to which you want to add members to
+>
+> `-Members`
+> 
+>* Specifies the users (or groups if desired) you want to add to the group. If you want to add multiple members, you can do that by separating them with commas in the command line. 
+> 
+> SOURCE: https://learn.microsoft.com/en-us/powershell/module/activedirectory/add-adgroupmember?view=windowsserver2022-ps
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/65f1b8d6-df70-487d-b6aa-c660e6fabaa9)
+
+`Get-ADGroupMember -Identity "CoolGroup"`
+
+This command is a way to verify the group membership of the user. Included in the screenshot is that **_Not Kerry_** is in the group.
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/c3ba4b6a-cde3-4af5-ab47-613f599428da)
+
+`Remove-ADUser -Identity "TotallyNotKerry" -Confirm:$false`
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/deef293a-752a-4f74-9f34-5923e85d601e)
+
+`Remove-ADGroup -Identity "CoolGroup" -Confirm:$false`
 
 
 

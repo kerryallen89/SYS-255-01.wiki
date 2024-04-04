@@ -164,7 +164,15 @@ This command is a way to verify the group membership of the user. Included in th
 
 `Remove-ADGroup -Identity "CoolGroup" -Confirm:$false`
 
+**FINAL SCREENSHOT FOR DELIVERABLE 6**
 
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/6cf22f04-7cdf-4cb3-b935-cf1b88c5fa2f)
+
+> I did this just so I could submit what I did entirely into my submission document
+
+### **Deliverable 7:  If you try the PS-Remoting commands against your workstation, it may fail due to firewall and other issues.  Research the problem and see if you can resolve them.  Take a screenshot of remote command invocation from AD to your workstation.**
+
+``
 
 
 

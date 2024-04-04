@@ -84,14 +84,48 @@ Move over to your AD Server (Windows Server) and open up a Powershell prompt.  T
 
 **My attempt at this:**
 
-![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/021ac133-7c08-409f-83a2-ebff5eedd89a)
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/48fcaf1b-54d1-4ba3-9b5b-0b24e8282b28)
 
 ### **Deliverable 4.  Provide a screenshot that shows a remote PS-Session and the command of your choice on FS01.**
 
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/e832f2da-2991-46d2-81de-62ee72f1fcb3)
 
+### **Deliverable 5.  The following command shows how one can just launch a command remotely without having an interactive session.  Explore the -ScriptBlock Option and provide a screenshot showing your own command launched on FS01.**
 
+**_EXAMPLE_**
 
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/25aca552-7814-4d3a-b210-dd6363eeda51)
 
+**_My attempt at this:_**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/54af7f63-862a-4ba4-8489-7bbfe22a7a82)
+
+### **Deliverable 6. Using Powershell on AD, figure out how to add a single user to Active Directory, and then how to add that user to a domain group that you create.  Provide a screenshot that shows the command syntax and execution w/ response.**
+> You need to run Powershell as Administrator for this step
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/165a5178-d363-44b8-b35a-b469aab5b9b6)
+
+`New-ADUser -SamAccountName "TotallyNotKerry" -Name "Not Kerry`
+
+> **Arguments for this command:**
+
+> `-SamAccountName`
+
+> * Specifies the User Logon Name
+
+> `-Name`
+
+> * Specifies the full name of the user 
+
+> SOURCE: https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-aduser?view=windowsserver2022-ps
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/e15609d4-2f8a-43ca-879c-15c6d136581a)
+
+``
+
+> SOURCE: https://learn.microsoft.com/en-us/powershell/module/activedirectory/new-adgroup?view=windowsserver2022-ps
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/85fb03dc-fdc4-43d7-a905-66a4667a6aa0)
 
 
 

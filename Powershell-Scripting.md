@@ -172,7 +172,35 @@ This command is a way to verify the group membership of the user. Included in th
 
 ### **Deliverable 7:  If you try the PS-Remoting commands against your workstation, it may fail due to firewall and other issues.  Research the problem and see if you can resolve them.  Take a screenshot of remote command invocation from AD to your workstation.**
 
-``
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/49ed0998-6fc7-4175-89e3-0946408bf34d)
+
+* To enable remote Powershell capabilities on wks02-kerry, I first had to run the command `Enable-PSRemoting -Force` in **_Powershell Administrator_** on wks02-kerry. 
+> I originally thought you had to run on ad02-kerry, but it took me 15 minutes of searching on StackOverflow and Reddit to figure out it should be enabled on where you want to remote to. 
+
+I did run into a problem trying to connect to the remote session between WKS02-KERRY and AD02-KERRY. Despite enabling the WinRM firewall exception, it still doesn't work. I tried using and not using administrative PowerShell. 
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/8bc98801-1d5c-48a9-ad9f-800f188dc169)
+
+screenshot of it not working via hostname and below will be a screenshot of it not working via IP address
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/e64be081-3bf1-4381-9c46-70412aa6b022)
+
+> Im gonna see if disabling the firewalls on both AD02-KERRY and WKS02-KERRY will work and to check the connectivity of both.
+
+I found out that my ad02-kerry DNS manager had my WKS02-kerry IP addressed logged as **_"10.0.5.100"_** and not **_"10.0.5.150"_**. I fixed it and I eventually was able to ping my wks02-kerry from ad02-kerry.
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/f9b61490-8b55-43da-9f7d-b28a5bb036aa)
+
+After fixing that and trying to connect to my FS01-KERRY again to see what went wrong, this finally happened.
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/c63163c2-5d9e-41bd-b75e-749186dd76a5)
+
+**I WAS ABLE TO GET IT TO WORK!!!!!**
+
+
+
+
+
 
 
 

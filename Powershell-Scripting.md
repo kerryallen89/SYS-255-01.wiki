@@ -1,0 +1,111 @@
+# **Powershell Scripting**
+
+## **Lab Setup**
+
+### **Prerequisites**
+
+First, make sure you're using your AD Server, File Server (FS01), and your wks02 server. Also, you have to be logged into the user "alice" for this assignment as shown below.
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/209437b9-8a87-413f-af46-05c2f0d19a98)
+
+### **Path, shortcuts, command completion, and history**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/c9251ee2-10d1-4c57-9cb9-19218b830326)
+
+This screenshot shows me performing commands within PowerShell such as **_"Write-Host $env:Path"_** and various other commands such as viewing what is inside the users file and the history of commands within alice.
+
+### **Looping**
+
+This code sequence shows the assignments of the $env:Path string to the $mypath variable. This is then followed by the conversion of that path to an array using a split operator. Once there is an array displayed, you can loop through it using the Foreach method. Which allows you to describe a language command that can traverse all the items in a collection of items. 
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/8e902220-e5e2-4f62-baf8-4637e5cb8ac6)
+
+### **Aliasign and Get-ChildItem**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/2b45af94-0880-42c3-a2ee-4b72877f9329)
+
+This screenshot shows the object-oriented nature of Powershell. The legacy  **_dir_** and **_ls_** commands point to a Powershell **_"cmdlet"_** called **_"Get-ChildItem"_** If the object contains other objects, it can be enumerated. 
+
+### **Create your own Alias**
+
+Here I created an Alias of another command that is commonly used in Linux systems which is **_"ifconfig"_**. This replaces the command **_"ipconfig"_**.
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/bcd4378e-837d-45bf-86fc-ad8fb3103a4c)
+
+Next, I am going to create a new Alias for another command which includes the command **_"tracert"_** and **_"traceroute"_**. I did this the same way I made ipconfig into ifconfig.
+
+### **Deliverable 1.  Create and demonstrate your own alias other than ifconfig.  Provide a screenshot of the alias creation syntax and execution.**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/dbb7a9e9-e491-4f90-8c0c-866db53c648d)
+
+### **Creating a script**
+
+After typing in the command **_"mkdir scripting ; cd scripting ; notepad servers.txt"_**, it opened up a notepad for a file called **_"servers.txt"_**. I also created a file for a script that responds using the txt file called **_"servers.ps1"_**. Below are the contents of both files and the commands I used to create both of them. 
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/d2f19712-63fa-4550-96ab-94d91f86c096)
+> The ps1 file is used later in this part of the lab, it's better to create it now just to have it in advance. I had trouble trying to do that part as the ps1 file didn't exist when I needed it. Also, look at what file you are in when doing these commands, The amount of times I had to check to see I wasn't in **_"C:\users\alice\scripting\scripting\scripting"_** was so bad. 
+
+This screenshot shows Powershell getting the content of server.txt:
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/422ad6f8-6e13-4abd-a97b-4dd617a96c45)
+
+This shows me accessing the contents of **_"servers.ps1"_** and utilizing the Set-Execution-Context command. This allows current users to run local scripts and digitally signed remote scripts. 
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/e399c1a6-37e0-4edc-8bdf-48cf1f6ec080)
+
+### **Deliverable 2. Extend this script to ping each server in the list one time. Provide a screenshot showing the syntax and output of your script.**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/b5cabae9-d194-4580-b161-e80f940d859e)
+
+This screenshot shows the scripting working by pinging the list of websites inside of **_servers.txt_**. Beside the Powershell terminal is a screenshot of the script itself. I added the line **_"ping -n 1 $server"_**. 
+
+### **Parameters**
+
+The script, as created, has a flaw in that the path and file name of the servers.txt file are "hard-coded", as opposed to being dynamically passed in as a parameter.  Take a look at the following program, and then extend servers.ps1 to accept a file path as a parameter.
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/44991073-e1f0-4584-ad15-7fe31ad566a5)
+
+**Consider the following set of DNS Resolution Commands:**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/54605feb-df60-4b8e-b108-ddc16d3f630b)
+
+### **Deliverable 3.  Write a script that takes two parameters that include the DNS response Type and a file with a list of hosts. Your output should look similar to the following.  You may need to conduct some research to see how to pass more than one parameter.  Provide a screenshot of your syntax and execution output.**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/9d35f5ab-8147-4886-9965-3c680d945d8a)
+> $listofthings and $type are the parameters being passed in the script.
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/4bad136e-2a78-4df9-b472-d1c5da686585)
+
+### **Remote Powershell**
+
+Move over to your AD Server (Windows Server) and open up a Powershell prompt.  Though Windows does not natively support SSH for remote access, Powershell can be invoked remotely using PSSession.  Refer to the following screenshot.
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/669a62f1-cf50-4964-bac8-58ae20a91622)
+
+**My attempt at this:**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/021ac133-7c08-409f-83a2-ebff5eedd89a)
+
+### **Deliverable 4.  Provide a screenshot that shows a remote PS-Session and the command of your choice on FS01.**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

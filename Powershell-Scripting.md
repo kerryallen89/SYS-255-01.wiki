@@ -193,7 +193,7 @@ I found out that my ad02-kerry DNS manager had my WKS02-kerry IP addressed logge
 
 After fixing that and trying to connect to my FS01-KERRY again to see what went wrong, this finally happened.
 
-![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/c63163c2-5d9e-41bd-b75e-749186dd76a5)
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/be5d126e-3f4a-4403-b18a-f172feedb70f)
 
 **I WAS ABLE TO GET IT TO WORK!!!!!**
 

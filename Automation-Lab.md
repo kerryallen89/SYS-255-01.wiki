@@ -48,5 +48,14 @@ In the next step, I have to edit the file *_"/etc/sudoers"_** and I am going to 
 
 After modifying the /etc/sudoers file to allow users who are in the wheel group to elevate to root without having to retype their password, here it is shown in kerry@clone02-kerry. 
 
+### **Deliverable 5.  Review the man page for pssh and construct a pssh hosts file containing your clone2 and clone3. Then execute the following non-privileged and privileged commands displaying inline standard output & errors as each host completes.  Provide screenshots showing the command and [SUCCESS OUTPUT] for all four commands:**
+* uptime
+* uname -a
+* sudo yum -y install tree
+* tree /etc/yum.repos.d/
+
+I decided to create file called **_"hostfile.txt"_** with both **_clone02-kerry_** and **_clone03-kerry_** as shown below.
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/a9da45ac-283c-424f-830d-d5306da318fd)
 
 

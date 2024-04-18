@@ -44,5 +44,9 @@ In the next step, I have to edit the file *_"/etc/sudoers"_** and I am going to 
 
 ### **Deliverable 4.  Provide a screenshot similar to the one below that shows passwordless access to clone2 or clone3 and elevation to root without retyping a password.**
 
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/e59e7013-068a-490a-98f0-89fda9bf27b0)
+
+After modifying the /etc/sudoers file to allow users who are in the wheel group to elevate to root without having to retype their password, here it is shown in kerry@clone02-kerry. 
+
 
 

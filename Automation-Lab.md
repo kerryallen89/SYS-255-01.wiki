@@ -25,3 +25,24 @@ I went back to see why I wasn't able to log into **_kerry@clone03-kerry_** witho
 
 ![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/ef697250-1d58-4fa5-87fa-52a88d1f8793)
 
+After putting in the commands to enable the server and all of the other commands I have done previously with getting this to work, I finally got kerry@clone03-kerry to be able to be logged into without a password. 
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/b6890aab-28aa-43af-9e85-7ee4ab22a2a8)
+
+### **Editing /etc/sudoers**
+
+In the next step, I have to edit the file *_"/etc/sudoers"_** and I am going to uncomment the line **_wheel ALL=(ALL) NOPASSWD: ALL_**. What this line does is that it lets me elevate to root without having to retype a password if the current user that I am in is in the wheel group. Its more of a quality of life change rather than a crucial change, but for the lab it is a deliverable. 
+> make sure to be in root access when you do this as the file will not show up if you aren't, I made that mistake at first.
+
+**_SHOWN ON KERRY@CLONE03-KERRY_**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/b6adb971-0006-4259-81dc-cc0bd27cf6b4)
+
+**_SHOWN ON KERRY@CLONE02-KERRY_**
+
+![image](https://github.com/kerryallen89/SYS-255-01/assets/113961774/7dc70ec4-c9e3-4b22-aa27-2140990217cd)
+
+### **Deliverable 4.  Provide a screenshot similar to the one below that shows passwordless access to clone2 or clone3 and elevation to root without retyping a password.**
+
+
+
